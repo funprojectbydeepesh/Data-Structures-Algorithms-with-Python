@@ -11,20 +11,21 @@ It is an algorithm that sorts an array from the lowest value to highest value.
 
 **To get idea**
 We implement the Bubble algorithm manually.
-Step 1: We start an unsorted array.
-[3,7,5,9,1]
-Step 2: We look at the first value.Compare the value but first value is lowest to next that's why we don't swap the value.
-[3,7,5,9,1]
-Step 3: Now we move forward and compare the value 7 and 5,next value is lower
-[3,7,5,9,1]
-Step 4: So we swap the value
-[3,5,7,9,1]
-Step 5: Taking one step forward, looking at 7 and 9 , we don't swap again.
-[3,5,7,9,1]
-Step 6: We compare the next value and swap the value
-[3,5,7,1,9]
 
-We loop for several time and achieve the letter.
+- Step 1: We start an unsorted array.
+  [3,7,5,9,1]
+- Step 2: We look at the first value.Compare the value but first value is lowest to next that's why we don't swap the value.
+  [3,7,5,9,1]
+- Step 3: Now we move forward and compare the value 7 and 5,next value is lower
+  [3,7,5,9,1]
+- Step 4: So we swap the value
+  [3,5,7,9,1]
+- Step 5: Taking one step forward, looking at 7 and 9 , we don't swap again.
+  [3,5,7,9,1]
+- Step 6: We compare the next value and swap the value
+  [3,5,7,1,9]
+
+- We loop for several time and achieve the letter.
 
 **Bubble Sort Implementation**
 
