@@ -4,7 +4,7 @@ It is used by a lot of algorithms.
 Arrays are indexed, means that each value in array has an index.It always start with index 0 in programming language like python, java and C.
 
 - **Time Complexity**
-- [Graph, Time Complexity graph](/Array/download.png)
+  [Graph, Time Complexity graph](/Array/download.png)
 
 **Lowest Value Of Array Sorting**
 
@@ -17,10 +17,10 @@ Arrays are indexed, means that each value in array has an index.It always start 
 4. Loop through all the elements in the array,
    - Pseudocode
 
-- Variable 'minVal' = array[0]
-- For each element in array
-- If current element < minVal
-- minVal = current element
+Variable 'minVal' = array[0]
+For each element in array
+If current element < minVal
+minVal = current element
 
 ```
  array = [2,5,8,1,9,3]
@@ -35,7 +35,7 @@ Arrays are indexed, means that each value in array has an index.It always start 
 
 - **Algorithm Time Complexity**
 
-- [graph, Time complexity of **Lowest Value Of Array Sorting** ](/Array/img_runtime_findlowest.png)
+[graph, Time complexity of **Lowest Value Of Array Sorting** ](/Array/img_runtime_findlowest.png)
 
 In the above program, the time the algorithm requires to execute is porportional or linear,
 to the volume of the data set because algorithm must visit every element one time to find the lowest value.
