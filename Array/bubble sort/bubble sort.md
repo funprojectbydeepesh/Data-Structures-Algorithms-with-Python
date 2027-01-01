@@ -26,7 +26,7 @@ Step 6: We compare the next value and swap the value
 
 We loop for several time and achieve the letter.
 
-** Bubble Sort Implementation**
+**Bubble Sort Implementation**
 
 1. An array with value to sort
 2. An inner loop that goes through the array and swapa values if the inital value is higher the next value. This loop must loop through one less value each time runs

@@ -62,6 +62,7 @@ In simple way, It is a set of step by step instructions to solve a given problem
 > "Any fool can write code that a computer can understand. Good programmers write code that humans can understand." — **Martin Fowler**
 
 **Data Structures and Algorithm Topic**
-[Introduction of Array](/Array/array.md)
 
-[Bubble Sort Algorithms](/Array/bubble%20sort/bubble%20sort.md)
+1. [Introduction of Array](/Array/array.md)
+
+2. [Bubble Sort Algorithms](/Array/bubble%20sort/bubble%20sort.md)
